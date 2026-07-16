@@ -1,0 +1,18 @@
+/* App-level custom styles. Most of EDUBot's styling is handled by Tailwind
+   utility classes directly in components — this file is reserved for the
+   handful of things Tailwind utilities can't express cleanly. */
+
+@keyframes fade-in {
+  from {
+    opacity: 0;
+    transform: translateY(4px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.animate-fade-in {
+  animation: fade-in 0.2s ease-out;
+}
